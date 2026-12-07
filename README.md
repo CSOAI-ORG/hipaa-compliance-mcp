@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/hipaa-compliance-mcp -->
-[![MCP Scorecard: 86/100](https://img.shields.io/badge/proofof.ai-86%2F100-5b21b6)](https://proofof.ai/scorecard/hipaa-compliance-mcp.html)
 
 # Hipaa Compliance MCP
 
@@ -134,4 +133,3 @@ pip install mcp
   "services": ["patient data processing", "analytics", "storage"]
 }
 ```
-
