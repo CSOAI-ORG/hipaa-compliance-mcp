@@ -22,16 +22,16 @@ from mcp.server.fastmcp import FastMCP
 
 # ── Authentication ──────────────────────────────────────────────
 try:
-    from meok_auth import check_access
+    from .meok_auth import check_access
 except ImportError:
     try:
-        from auth_middleware import check_access
+        from .auth_middleware import check_access
     except ImportError:
         def check_access(api_key: str) -> tuple:
             return (True, "Open access", "community")
 
 try:
-    from compliance_neural import ComplianceNeuralNet
+    from .compliance_neural import ComplianceNeuralNet
     _neural_net = ComplianceNeuralNet("hipaa")
 except ImportError:
     _neural_net = None
