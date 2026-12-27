@@ -17,15 +17,14 @@ classifiers = [
     "Operating System :: OS Independent",
     "Topic :: Software Development :: Libraries",
 ]
-dependencies = ["mcp>=1.0.0"]
+dependencies = ["mcp>=1.0.0,<2"]
 
 [project.urls]
 Homepage = "https://csoai.org"
 Repository = "https://github.com/CSOAI-ORG/hipaa-compliance-mcp"
 
 [tool.hatch.build.targets.wheel]
-packages = ["."]
-only-include = ["auth_middleware.py", "server.py"]
+packages = ["hipaa_compliance_mcp"]
 
 [project.scripts]
 hipaa-compliance-mcp = "hipaa_compliance_mcp.server:main"
